@@ -1,0 +1,11 @@
+hub_id,city,docks,staff_per_shift,shift_change_time
+H01,Mangaluru,5,14,06:00
+H02,Bengaluru,11,18,06:00
+H03,Mysuru,10,10,06:00
+H04,Hubballi,8,21,14:30
+H05,Belagavi,8,21,06:00
+H06,Kochi,7,9,06:00
+H07,Goa,8,16,14:30
+H08,Pune,4,13,06:00
+H09,Hyderabad,7,12,06:00
+H10,Chennai,12,19,22:00
